@@ -1,6 +1,6 @@
 {
   "name": "Pyintel_Lux",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ultra-lightweight, zero-allocation binary telemetry and autonomous mesh networking engine for microcontrollers.",
   "keywords": [
     "telemetry",
