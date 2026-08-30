@@ -1,0 +1,35 @@
+{
+  "name": "Pyintel_Lux",
+  "version": "0.1.1",
+  "description": "Ultra-lightweight, zero-allocation binary telemetry and autonomous mesh networking engine for microcontrollers.",
+  "keywords": [
+    "telemetry",
+    "mesh",
+    "esp-now",
+    "ble",
+    "esp32",
+    "nrf52",
+    "microbit",
+    "zero-copy",
+    "p2p"
+  ],
+  "authors": [
+    {
+      "name": "Pyintel",
+      "email": "dev@pyintel.cc",
+      "url": "https://pyintel.cc"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Pyintel/pyintel-lux-platformio.git"
+  },
+  "homepage": "https://github.com/Pyintel/pyintel-lux-platformio",
+  "frameworks": "*",
+  "platforms": "*",
+  "headers": [
+    "Pyintel_Lux.h",
+    "Lux.h"
+  ],
+  "examples": "examples/*/*.ino"
+}
